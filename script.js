@@ -1,3 +1,4 @@
+document.documentElement.classList.add('js');
 document.addEventListener("DOMContentLoaded", () => {
   // قائمة الموبايل
   const menuBtn = document.getElementById("menuBtn");
@@ -121,8 +122,7 @@ document.addEventListener("DOMContentLoaded", () => {
     tabs[i].click();
     programmatic = false;
     const pct = ((i + 1) / tabs.length) * 100;
-    fill.style.width = pct + "%";
-    drop.style.right = pct + "%";
+    fill.parentElement.style.setProperty("--p", pct);
     panel.classList.remove("swap");
     void panel.offsetWidth;
     panel.classList.add("swap");
