@@ -79,7 +79,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // فقاعات صاعدة في الهيرو
   const bubbles = document.getElementById("bubbles");
   if (bubbles && !reduced) {
-    for (let i = 0; i < 14; i++) {
+    for (let i = 0; i < 26; i++) {
       const b = document.createElement("span");
       const size = 8 + Math.random() * 42;
       b.className = "bubble";
@@ -147,3 +147,23 @@ document.addEventListener("DOMContentLoaded", () => {
     stageObserver.observe(document.getElementById("stages"));
   }
 });
+
+  // شاشة تحميل باللوجو عند فتح الموقع والتنقل بين الأقسام
+  const preloader = document.getElementById("preloader");
+  if (preloader) {
+    const hidePreloader = () => preloader.classList.add("hide");
+    if (reduced) hidePreloader();
+    else setTimeout(hidePreloader, 900);
+    document.querySelectorAll('a[href^="#"]').forEach((link) => {
+      link.addEventListener("click", (event) => {
+        const target = document.querySelector(link.getAttribute("href"));
+        if (!target || reduced) return;
+        event.preventDefault();
+        preloader.classList.remove("hide");
+        setTimeout(() => {
+          target.scrollIntoView({ behavior: "smooth" });
+          hidePreloader();
+        }, 550);
+      });
+    });
+  }

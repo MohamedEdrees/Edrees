@@ -5,19 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>شركة إدريس للتجهيزات المائية | Edrees for Water Treatment Technologies</title>
 <meta name="description" content="شركة إدريس للتجهيزات المائية — أنظمة فلاتر وتنقية، محطات معالجة وتحلية، وتجهيزات ومستلزمات مائية للمنازل والمنشآت الصناعية والتجارية والسكنية في مصر.">
-<link rel="icon" href="Logo.png">
+<link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 <div class="scroll-progress" id="scrollProgress"></div>
+<div class="preloader" id="preloader" aria-hidden="true">
+  <img src="logo.png" alt="">
+  <span class="preloader-drop"><i class="fa-solid fa-droplet"></i></span>
+</div>
 
 <header id="siteHeader">
   <a class="brand" href="#home" aria-label="شركة إدريس للتجهيزات المائية">
-    <img src="Logo.png" alt="شعار شركة إدريس للتجهيزات المائية">
+    <img src="logo.png" alt="شعار شركة إدريس للتجهيزات المائية">
     <span class="brand-text">شركة إدريس<small>للتجهيزات المائية</small></span>
   </a>
   <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
@@ -25,7 +29,6 @@
     <a href="#about">من نحن</a>
     <a href="#services">خدماتنا</a>
     <a href="#stages">مراحل التنقية</a>
-    <a href="#video">الفيديو</a>
     <a href="#sectors">قطاعات نخدمها</a>
     <a href="#contact" class="nav-cta">تواصل معنا</a>
   </nav>
@@ -38,12 +41,17 @@
       <div class="hero-copy">
         <p class="hero-en" dir="ltr">Edrees for Water Treatment Technologies</p>
         <h1>مياه أنقى لبيتك ومنشأتك، بنظام مصمم لطبيعة المياه عندك</h1>
-        <p class="hero-desc">من فلاتر المنازل إلى محطات المعالجة والتحلية للمصانع والمزارع والمشاريع الكبرى في مصر. ندرس المياه أولًا، ثم نختار معك النظام المناسب.</p>
+        <p class="hero-desc">شركة مصرية متخصصة في معالجة المياه: من فلاتر المنازل إلى محطات المعالجة والتحلية للمصانع والمزارع والمشاريع الكبرى داخل مصر. ندرس المياه أولًا، ثم نختار معك النظام المناسب.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#services">شوف خدماتنا</a>
           <a class="btn btn-ghost" href="https://wa.me/2010000434674" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> كلمنا واتساب</a>
         </div>
         <p class="hero-note">الخط الساخن والدعم: <a href="tel:+2010000434674" dir="ltr">01000434674</a></p>
+        <ul class="hero-counters">
+          <li><strong data-count="7">0</strong><span>مراحل تنقية</span></li>
+          <li><strong data-count="3">0</strong><span>مجالات خدمة</span></li>
+          <li><strong data-count="6">0</strong><span>قطاعات نخدمها</span></li>
+        </ul>
       </div>
       <figure class="hero-media">
         <img src="filters.jpg" alt="أنظمة فلاتر المياه من شركة إدريس">
@@ -56,11 +64,16 @@
     </svg>
   </section>
 
+  <div class="marquee" aria-hidden="true"><div class="marquee-track">
+    <span>أنظمة الفلاتر والتنقية</span><i class="fa-solid fa-droplet"></i><span>محطات المعالجة والتحلية</span><i class="fa-solid fa-droplet"></i><span>التجهيزات والمستلزمات المائية</span><i class="fa-solid fa-droplet"></i><span>سبع مراحل تنقية</span><i class="fa-solid fa-droplet"></i>
+    <span>أنظمة الفلاتر والتنقية</span><i class="fa-solid fa-droplet"></i><span>محطات المعالجة والتحلية</span><i class="fa-solid fa-droplet"></i><span>التجهيزات والمستلزمات المائية</span><i class="fa-solid fa-droplet"></i><span>سبع مراحل تنقية</span><i class="fa-solid fa-droplet"></i>
+  </div></div>
+
   <section class="section" id="about">
     <div class="container about-grid">
       <div class="reveal">
         <h2>من نحن</h2>
-        <p class="lead">شركة إدريس للتجهيزات المائية تعمل في حلول معالجة المياه وتصفيتها في السوق المصري، للمنشآت الصناعية والتجارية والسكنية.</p>
+        <p class="lead">شركة إدريس للتجهيزات المائية تعمل في حلول معالجة المياه وتصفيتها داخل مصر، للمنشآت الصناعية والتجارية والسكنية.</p>
         <p>شغلنا يبدأ من طبيعة المياه نفسها: ندرسها، ونصمم نظام المعالجة المناسب لاحتياجك التشغيلي، ونتابع معك من التصميم والتركيب إلى الدعم الفني الدوري.</p>
         <ul class="check-list">
           <li>دراسة طبيعة المياه قبل اختيار النظام</li>
@@ -139,24 +152,6 @@
     </div>
   </section>
 
-  <section class="section section-alt" id="video">
-    <div class="container video-grid">
-      <div class="reveal">
-        <h2>شاهد مراحل التنقية</h2>
-        <p class="lead">فيديو موشن جرافيكس قصير يشرح رحلة المياه عبر المراحل السبع: رواسب، كربون نشط، كربون مضغوط، <bdi>RO</bdi>، كربون بعد التخزين، معادن، قلوي.</p>
-        <p>لو عايز تعرف النظام المناسب لمياه بيتك أو منشأتك، ابعتلنا على واتساب وهنرد عليك بالتفاصيل.</p>
-        <a class="btn btn-primary" href="https://wa.me/201009656747" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> المبيعات والاستشارات</a>
-      </div>
-      <figure class="video-frame reveal">
-        <video controls playsinline preload="metadata" poster="filters.jpg" aria-label="فيديو موشن جرافيكس لمراحل تنقية المياه السبع">
-          <source src="media/idrees-water-stages.mp4" type="video/mp4">
-          متصفحك لا يدعم تشغيل الفيديو.
-        </video>
-        <figcaption>مراحل تنقية المياه السبع: شركة إدريس للتجهيزات المائية</figcaption>
-      </figure>
-    </div>
-  </section>
-
   <section class="section" id="why">
     <div class="container">
       <div class="section-head reveal">
@@ -197,7 +192,7 @@
     <div class="container">
       <div class="section-head reveal">
         <h2>تواصل معنا</h2>
-        <p>ابدأ مشروعك أو اطلب استشارة فنية، وهنساعدك تحدد نظام المياه الأمثل لمنشأتك.</p>
+        <p>ابدأ مشروعك أو اطلب استشارة فنية داخل مصر، وهنساعدك تحدد نظام المياه الأمثل لمنشأتك.</p>
       </div>
       <div class="contact-rows reveal">
         <a class="contact-row" href="https://wa.me/2010000434674" target="_blank" rel="noopener">
@@ -217,12 +212,12 @@
 </main>
 
 <footer>
-  <img src="Logo.png" alt="شعار شركة إدريس للتجهيزات المائية">
+  <img src="logo.png" alt="شعار شركة إدريس للتجهيزات المائية">
   <p>© <span id="year">2026</span> شركة إدريس للتجهيزات المائية. جميع الحقوق محفوظة.</p>
 </footer>
 
 <a class="float-whatsapp" href="https://wa.me/2010000434674" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب"><i class="fa-brands fa-whatsapp"></i></a>
 
-<script src="script.js?v=6"></script>
+<script src="script.js?v=7"></script>
 </body>
 </html>
