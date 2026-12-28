@@ -78,7 +78,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // فقاعات صاعدة في الهيرو
   const bubbles = document.getElementById("bubbles");
   if (bubbles && !reduced) {
-    for (let i = 0; i < 26; i++) {
+    for (let i = 0; i < 14; i++) {
       const b = document.createElement("span");
       const size = 8 + Math.random() * 42;
       b.className = "bubble";
@@ -91,7 +91,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // دخول متدرج للكروت
-  document.querySelectorAll(".cards,.features,.sectors,.process").forEach((group) => {
+  document.querySelectorAll(".services,.features,.sectors,.process").forEach((group) => {
     [...group.children].forEach((child, i) => child.style.setProperty("--d", i * 0.12 + "s"));
   });
 
