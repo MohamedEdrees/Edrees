@@ -150,14 +150,15 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // شاشة تحميل باللوجو عند فتح الموقع والتنقل بين الأقسام
   const preloader = document.getElementById("preloader");
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (preloader) {
     const hidePreloader = () => preloader.classList.add("hide");
-    if (reduced) hidePreloader();
+    if (reducedMotion) hidePreloader();
     else setTimeout(hidePreloader, 900);
     document.querySelectorAll('a[href^="#"]').forEach((link) => {
       link.addEventListener("click", (event) => {
         const target = document.querySelector(link.getAttribute("href"));
-        if (!target || reduced) return;
+        if (!target || reducedMotion) return;
         event.preventDefault();
         preloader.classList.remove("hide");
         setTimeout(() => {
