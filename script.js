@@ -168,3 +168,30 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     });
   }
+
+  // أسئلة شائعة: أكورديون
+  document.querySelectorAll(".faq-item").forEach((item) => {
+    const btn = item.querySelector(".faq-q");
+    btn.addEventListener("click", () => {
+      const open = item.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open);
+    });
+  });
+
+  // طلب استشارة: رسالة واتساب جاهزة للمبيعات والاستشارات
+  const consultForm = document.getElementById("consultForm");
+  if (consultForm) {
+    consultForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const name = document.getElementById("consultName").value.trim();
+      const phone = document.getElementById("consultPhone").value.trim();
+      const type = document.getElementById("consultType").value;
+      const msg = document.getElementById("consultMsg").value.trim();
+      const lines = ["طلب استشارة من موقع شركة إدريس للتجهيزات المائية"];
+      if (name) lines.push("الاسم: " + name);
+      if (phone) lines.push("رقم الموبايل: " + phone);
+      lines.push("نوع الاستخدام: " + type);
+      if (msg) lines.push("الاحتياج: " + msg);
+      window.open("https://wa.me/201009656747?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
+    });
+  }
