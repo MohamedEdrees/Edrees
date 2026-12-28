@@ -10,9 +10,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
+<div class="scroll-progress" id="scrollProgress"></div>
 
 <header id="siteHeader">
   <a class="brand" href="#home" aria-label="شركة إدريس للتجهيزات المائية">
@@ -34,6 +35,7 @@
   <!-- Hero -->
   <section class="hero" id="home">
     <div class="hero-overlay"></div>
+    <div class="bubbles" id="bubbles" aria-hidden="true"></div>
     <div class="hero-inner reveal">
       <div class="hero-logo"><img src="Logo.png" alt="شركة إدريس للتجهيزات المائية"></div>
       <p class="hero-en" dir="ltr">Edrees for Water Treatment Technologies</p>
@@ -43,9 +45,33 @@
         <a class="btn btn-primary" href="#services">اكتشف خدماتنا</a>
         <a class="btn btn-whatsapp" href="https://wa.me/2010000434674" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> اطلب استشارة</a>
       </div>
+      <div class="hero-stats">
+        <div class="stat"><strong data-count="7">0</strong><span>مراحل تنقية</span></div>
+        <div class="stat"><strong data-count="3">0</strong><span>مجالات خدمة</span></div>
+        <div class="stat"><strong data-count="6">0</strong><span>قطاعات نخدمها</span></div>
+      </div>
     </div>
+    <svg class="hero-waves" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path class="wave wave-back" d="M0,64 C240,110 480,20 720,56 C960,92 1200,30 1440,64 L1440,120 L0,120 Z"></path>
+      <path class="wave wave-front" d="M0,84 C240,40 480,110 720,80 C960,50 1200,100 1440,78 L1440,120 L0,120 Z"></path>
+    </svg>
     <a class="scroll-hint" href="#about" aria-label="انزل لأسفل"><i class="fa-solid fa-chevron-down"></i></a>
   </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>أنظمة فلاتر وتنقية</span><i class="fa-solid fa-droplet"></i>
+      <span>محطات معالجة وتحلية</span><i class="fa-solid fa-droplet"></i>
+      <span>تجهيزات ومستلزمات مائية</span><i class="fa-solid fa-droplet"></i>
+      <span>سبع مراحل تنقية</span><i class="fa-solid fa-droplet"></i>
+      <span>دعم هندسي متكامل</span><i class="fa-solid fa-droplet"></i>
+      <span>أنظمة فلاتر وتنقية</span><i class="fa-solid fa-droplet"></i>
+      <span>محطات معالجة وتحلية</span><i class="fa-solid fa-droplet"></i>
+      <span>تجهيزات ومستلزمات مائية</span><i class="fa-solid fa-droplet"></i>
+      <span>سبع مراحل تنقية</span><i class="fa-solid fa-droplet"></i>
+      <span>دعم هندسي متكامل</span><i class="fa-solid fa-droplet"></i>
+    </div>
+  </div>
 
   <!-- About -->
   <section class="section" id="about">
@@ -120,6 +146,10 @@
         <button class="stage" data-stage="4" role="tab" aria-selected="false"><span>5</span>كربون بعد التخزين</button>
         <button class="stage" data-stage="5" role="tab" aria-selected="false"><span>6</span>معادن</button>
         <button class="stage" data-stage="6" role="tab" aria-selected="false"><span>7</span>قلوي</button>
+      </div>
+      <div class="flow-track reveal" aria-hidden="true">
+        <div class="flow-fill" id="flowFill"></div>
+        <div class="flow-drop" id="flowDrop"><i class="fa-solid fa-droplet"></i></div>
       </div>
       <div class="stage-panel reveal" id="stagePanel">
         <div class="stage-drop"><i class="fa-solid fa-droplet"></i></div>
@@ -202,6 +232,6 @@
 
 <a class="float-whatsapp" href="https://wa.me/2010000434674" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب"><i class="fa-brands fa-whatsapp"></i></a>
 
-<script src="script.js?v=2"></script>
+<script src="script.js?v=4"></script>
 </body>
 </html>

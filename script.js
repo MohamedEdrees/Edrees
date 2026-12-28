@@ -63,3 +63,87 @@ document.addEventListener("DOMContentLoaded", () => {
   document.getElementById("year").textContent = new Date().getFullYear();
   console.log("إدريس للتجهيزات المائية: تم تحميل الملفات بنجاح.");
 });
+
+// ===== Motion graphics =====
+document.addEventListener("DOMContentLoaded", () => {
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // شريط تقدم القراءة
+  const progress = document.getElementById("scrollProgress");
+  window.addEventListener("scroll", () => {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    progress.style.width = (max > 0 ? (scrollY / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  // فقاعات صاعدة في الهيرو
+  const bubbles = document.getElementById("bubbles");
+  if (bubbles && !reduced) {
+    for (let i = 0; i < 26; i++) {
+      const b = document.createElement("span");
+      const size = 8 + Math.random() * 42;
+      b.className = "bubble";
+      b.style.width = b.style.height = size + "px";
+      b.style.left = Math.random() * 100 + "%";
+      b.style.animationDuration = 7 + Math.random() * 9 + "s";
+      b.style.animationDelay = -Math.random() * 12 + "s";
+      bubbles.appendChild(b);
+    }
+  }
+
+  // دخول متدرج للكروت
+  document.querySelectorAll(".cards,.features,.sectors,.process").forEach((group) => {
+    [...group.children].forEach((child, i) => child.style.setProperty("--d", i * 0.12 + "s"));
+  });
+
+  // عدّادات الهيرو
+  document.querySelectorAll("[data-count]").forEach((el) => {
+    const target = Number(el.dataset.count);
+    if (reduced) { el.textContent = target; return; }
+    const start = performance.now(), dur = 1500;
+    const tick = (now) => {
+      const p = Math.min((now - start) / dur, 1);
+      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+      if (p < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  });
+
+  // تشغيل تلقائي لمراحل التنقية مع خط السريان
+  const tabs = [...document.querySelectorAll(".stage")];
+  const fill = document.getElementById("flowFill");
+  const drop = document.getElementById("flowDrop");
+  const panel = document.getElementById("stagePanel");
+  let current = 0, timer = null, resumeAt = 0, programmatic = false;
+
+  const showStage = (i) => {
+    current = i;
+    programmatic = true;
+    tabs[i].click();
+    programmatic = false;
+    const pct = ((i + 1) / tabs.length) * 100;
+    fill.style.width = pct + "%";
+    drop.style.right = pct + "%";
+    panel.classList.remove("swap");
+    void panel.offsetWidth;
+    panel.classList.add("swap");
+  };
+  tabs.forEach((tab, i) => tab.addEventListener("click", () => {
+    if (!programmatic) { resumeAt = Date.now() + 10000; showStage(i); }
+  }));
+
+  if (!reduced) {
+    const stageObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting && !timer) {
+          timer = setInterval(() => {
+            if (Date.now() >= resumeAt) showStage((current + 1) % tabs.length);
+          }, 2400);
+        } else if (!entry.isIntersecting && timer) {
+          clearInterval(timer);
+          timer = null;
+        }
+      });
+    }, { threshold: 0.25 });
+    stageObserver.observe(document.getElementById("stages"));
+  }
+});
