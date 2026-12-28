@@ -128,7 +128,8 @@ nav a.nav-cta:hover{background:var(--navy)}
 .contact-site{margin-top:36px;color:#7cc2ff;font-weight:800;letter-spacing:1px}
 
 /* Footer */
-footer{background:#03050a;color:#8fa3bd;text-align:center;padding:38px 5%}
+footer{background:#03050a;color:#8fa3bd;text-align:center;padding:38px 84px}
+footer p{line-height:1.8}
 footer img{height:56px;width:auto;margin:0 auto 16px;background:#fff;border-radius:12px;padding:6px 12px}
 .float-whatsapp{position:fixed;bottom:24px;left:24px;z-index:999;width:60px;height:60px;border-radius:50%;background:var(--whatsapp);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.9rem;box-shadow:0 14px 30px rgba(37,211,102,.45);transition:transform .2s}
 .float-whatsapp:hover{transform:scale(1.08)}
@@ -160,4 +161,6 @@ footer img{height:56px;width:auto;margin:0 auto 16px;background:#fff;border-radi
   .cards,.features,.sectors,.process{grid-template-columns:1fr}
   .stage-panel{flex-direction:column;text-align:center;padding:28px 22px}
   .contact-card{min-width:0;width:100%}
+  .float-whatsapp{width:52px;height:52px;font-size:1.6rem;bottom:18px;left:18px}
+  footer{padding:38px 76px}
 }
