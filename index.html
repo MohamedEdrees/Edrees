@@ -1,140 +1,207 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>إدريس للتجهيزات المائية | Edrees Water Treatment</title>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شركة إدريس للتجهيزات المائية | Edrees for Water Treatment Technologies</title>
+<meta name="description" content="شركة إدريس للتجهيزات المائية — أنظمة فلاتر وتنقية، محطات معالجة وتحلية، وتجهيزات ومستلزمات مائية للمنازل والمنشآت الصناعية والتجارية والسكنية في مصر.">
+<link rel="icon" href="Logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 
-    <header>
-        <div class="brand-wrapper">
-            <div class="logo-container">
-                <img src="Logo.png" alt="شعار شركة إدريس للتجهيزات المائية">
-            </div>
-            <div class="logo-text-side">
-                شركة إدريس للتجهيزات المائية
-            </div>
+<header id="siteHeader">
+  <a class="brand" href="#home" aria-label="شركة إدريس للتجهيزات المائية">
+    <img src="Logo.png" alt="شعار شركة إدريس للتجهيزات المائية">
+    <span class="brand-text">شركة إدريس<small>للتجهيزات المائية</small></span>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  <nav id="mainNav">
+    <a href="#home">الرئيسية</a>
+    <a href="#about">من نحن</a>
+    <a href="#services">خدماتنا</a>
+    <a href="#stages">مراحل التنقية</a>
+    <a href="#sectors">قطاعات نخدمها</a>
+    <a href="#contact" class="nav-cta">تواصل معنا</a>
+  </nav>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-inner reveal">
+      <div class="hero-logo"><img src="Logo.png" alt="شركة إدريس للتجهيزات المائية"></div>
+      <p class="hero-en" dir="ltr">Edrees for Water Treatment Technologies</p>
+      <h1>شركة إدريس للتجهيزات المائية</h1>
+      <p class="hero-desc">حلول متكاملة لمعالجة المياه وتنقيتها في السوق المصري، من أنظمة الفلاتر المنزلية إلى محطات المعالجة والتحلية للمنشآت الصناعية والتجارية والسكنية.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#services">اكتشف خدماتنا</a>
+        <a class="btn btn-whatsapp" href="https://wa.me/2010000434674" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> اطلب استشارة</a>
+      </div>
+    </div>
+    <a class="scroll-hint" href="#about" aria-label="انزل لأسفل"><i class="fa-solid fa-chevron-down"></i></a>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="reveal">
+        <p class="eyebrow">من نحن</p>
+        <h2>خبرة هندسية في خدمة مياه أنقى</h2>
+        <p>تعمل شركة إدريس للتجهيزات المائية في تقديم أحدث حلول تكنولوجيا معالجة المياه وتصفيتها وتطويرها في السوق المصري، وتلتزم بمعايير الهندسة والجودة لتقديم مياه نقية للمنشآت الصناعية والتجارية والسكنية.</p>
+        <p>ندرس طبيعة المياه أولًا، ثم نصمم نظام المعالجة المناسب لاحتياجات كل عميل التشغيلية، ونتابع معه من التصميم والتركيب إلى الدعم الفني الدوري.</p>
+        <ul class="check-list">
+          <li><i class="fa-solid fa-circle-check"></i> دراسة طبيعة المياه قبل اختيار النظام</li>
+          <li><i class="fa-solid fa-circle-check"></i> حلول مصممة للمنازل والمنشآت والمشاريع الكبرى</li>
+          <li><i class="fa-solid fa-circle-check"></i> فريق هندسي للتصميم والتركيب والمتابعة</li>
+        </ul>
+      </div>
+      <div class="about-media reveal">
+        <img src="station.jpg" alt="محطات معالجة مياه متكاملة">
+        <div class="about-badge"><i class="fa-solid fa-droplet"></i><span>معالجة · تنقية · تحلية</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">خدماتنا</p>
+        <h2>حلولنا ومنتجاتنا المتكاملة</h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-media"><img src="filters.jpg" alt="أنظمة فلاتر المياه"><span class="card-icon"><i class="fa-solid fa-filter"></i></span></div>
+          <div class="card-body">
+            <h3>أنظمة الفلاتر والتنقية</h3>
+            <p>حلول تنقية متعددة المراحل للتخلص من الشوائب والكلور والأملاح والمعادن الزائدة، مصممة لتلبية احتياجات المنازل والمنشآت التجارية.</p>
+            <a href="#stages" class="card-link">تعرف على مراحل التنقية <i class="fa-solid fa-arrow-left"></i></a>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-media"><img src="station.jpg" alt="محطات معالجة وتحلية المياه"><span class="card-icon"><i class="fa-solid fa-industry"></i></span></div>
+          <div class="card-body">
+            <h3>محطات المعالجة والتحلية</h3>
+            <p>تصميم محطات تحلية مياه الآبار والمياه الجوفية والمحطات المركزية وتوريدها وتركيبها للمصانع والمزارع والمشاريع الكبرى داخل مصر.</p>
+            <a href="#contact" class="card-link">اطلب دراسة لمشروعك <i class="fa-solid fa-arrow-left"></i></a>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-media"><img src="equipment.jpg" alt="تجهيزات وقطع غيار خطوط المياه"><span class="card-icon"><i class="fa-solid fa-gears"></i></span></div>
+          <div class="card-body">
+            <h3>التجهيزات والمستلزمات المائية</h3>
+            <p>مجموعة واسعة من التجهيزات والمكونات الميكانيكية والذكية، تشمل المضخات والعدادات وقطع الغيار المعتمدة لمحطات المياه وفلاترها.</p>
+            <a href="#contact" class="card-link">اسأل عن المتوفر <i class="fa-solid fa-arrow-left"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stages -->
+  <section class="section section-dark" id="stages">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">أنظمة الفلاتر</p>
+        <h2>سبع مراحل لتنقية المياه</h2>
+        <p class="section-sub">اضغط على أي مرحلة لتعرف دورها في رحلة المياه داخل الفلتر.</p>
+      </div>
+      <div class="stages reveal" id="stageTabs" role="tablist" aria-label="مراحل تنقية المياه">
+        <button class="stage active" data-stage="0" role="tab" aria-selected="true"><span>1</span>رواسب</button>
+        <button class="stage" data-stage="1" role="tab" aria-selected="false"><span>2</span>كربون نشط</button>
+        <button class="stage" data-stage="2" role="tab" aria-selected="false"><span>3</span>كربون مضغوط</button>
+        <button class="stage" data-stage="3" role="tab" aria-selected="false"><span>4</span><bdi>RO</bdi></button>
+        <button class="stage" data-stage="4" role="tab" aria-selected="false"><span>5</span>كربون بعد التخزين</button>
+        <button class="stage" data-stage="5" role="tab" aria-selected="false"><span>6</span>معادن</button>
+        <button class="stage" data-stage="6" role="tab" aria-selected="false"><span>7</span>قلوي</button>
+      </div>
+      <div class="stage-panel reveal" id="stagePanel">
+        <div class="stage-drop"><i class="fa-solid fa-droplet"></i></div>
+        <div>
+          <h3 id="stageTitle">المرحلة الأولى: رواسب</h3>
+          <p id="stageText">تحجز الشوائب والرواسب الظاهرة في المياه، وتحمي المراحل التالية من الانسداد.</p>
         </div>
-        <div class="header-tag">الموقع الرسمي قريباً</div>
-    </header>
+      </div>
+    </div>
+  </section>
 
-    <section class="hero">
-        <div class="water-drop-bg"><i class="fa-solid fa-droplet"></i></div>
-        
-        <div class="hero-water-drop-container">
-            <img src="Logo.png" alt="شركة إدريس للتجهيزات المائية">
-        </div>
-        <br>
-        
-        <p class="subtitle">Edrees for water treatment Technologies</p>
-        <h1>شركة إدريس للتجهيزات المائية</h1>
-        <p class="description">
-            نحن رواد تقديم وتطوير أحدث حلول تكنولوجيا معالجة وتصفية المياه في السوق المصري. نلتزم بأعلى معايير الهندسة والجودة لتقديم مياه نقية وآمنة تماماً للمنشآت الصناعية والتجارية والسكنية.
-        </p>
-    </section>
+  <!-- Why us + process -->
+  <section class="section" id="why">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">لماذا إدريس؟</p>
+        <h2>شريكك في كل خطوة</h2>
+      </div>
+      <div class="features">
+        <div class="feature reveal"><span class="feature-icon"><i class="fa-solid fa-microchip"></i></span><h3>تكنولوجيا ذكية متطورة</h3><p>نعتمد على أحدث التقنيات الهندسية لضمان استدامة الأنظمة وتوفير استهلاك الطاقة والمياه.</p></div>
+        <div class="feature reveal"><span class="feature-icon"><i class="fa-solid fa-droplet"></i></span><h3>حلول مصممة لمصر</h3><p>ندرس طبيعة المياه ونقدم أنظمة معالجة مصممة خصيصًا لتناسب الاحتياجات التشغيلية.</p></div>
+        <div class="feature reveal"><span class="feature-icon"><i class="fa-solid fa-user-gear"></i></span><h3>دعم هندسي متكامل</h3><p>فريق متخصص من المهندسين والفنيين جاهز للتصميم والتركيب والمتابعة الدورية.</p></div>
+      </div>
+      <ol class="process reveal">
+        <li><span>1</span><h3>دراسة المياه</h3><p>نفهم طبيعة المياه واحتياجك الفعلي.</p></li>
+        <li><span>2</span><h3>اختيار النظام</h3><p>نرشح الحل الأنسب لحجم الاستخدام.</p></li>
+        <li><span>3</span><h3>التوريد والتركيب</h3><p>نركّب النظام ونشغّله بأيدي فنيين متخصصين.</p></li>
+        <li><span>4</span><h3>المتابعة والدعم</h3><p>متابعة دورية ودعم فني عند الحاجة.</p></li>
+      </ol>
+    </div>
+  </section>
 
-    <section class="section-container">
-        <div class="section-title">
-            <h2>حلولنا ومنتجاتنا المتكاملة</h2>
-        </div>
-        
-        <div class="grid-products">
-            <div class="product-card">
-                <div class="image-wrapper">
-                    <div class="card-icon-badge"><i class="fa-solid fa-filter"></i></div>
-                    <img src="filters.jpg" alt="أنظمة فلاتر المياه المتطورة">
-                </div>
-                <div class="card-body">
-                    <h3>أنظمة الفلاتر والتنقية</h3>
-                    <p>حلول تنقية ذكية متعددة المراحل للتخلص التام من الشوائب والكلور والأملاح والمعادن الزائدة، مصممة لتلبية متطلبات المنازل والمنشآت التجارية بنقاء مطلق.</p>
-                </div>
-            </div>
+  <!-- Sectors -->
+  <section class="section section-alt" id="sectors">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">قطاعات نخدمها</p>
+        <h2>حلول لكل استخدام</h2>
+      </div>
+      <div class="sectors reveal">
+        <div class="sector"><i class="fa-solid fa-house"></i><span>المنازل</span></div>
+        <div class="sector"><i class="fa-solid fa-building"></i><span>المنشآت التجارية والسكنية</span></div>
+        <div class="sector"><i class="fa-solid fa-industry"></i><span>المصانع</span></div>
+        <div class="sector"><i class="fa-solid fa-wheat-awn"></i><span>المزارع</span></div>
+        <div class="sector"><i class="fa-solid fa-city"></i><span>المشاريع الكبرى</span></div>
+        <div class="sector"><i class="fa-solid fa-water"></i><span>مياه الآبار والمياه الجوفية</span></div>
+      </div>
+    </div>
+  </section>
 
-            <div class="product-card">
-                <div class="image-wrapper">
-                    <div class="card-icon-badge"><i class="fa-solid fa-industry"></i></div>
-                    <img src="station.jpg" alt="محطات معالجة مياه متكاملة">
-                </div>
-                <div class="card-body">
-                    <h3>محطات المعالجة والتحلية</h3>
-                    <p>تصميم وتوريد وتركيب محطات تحلية مياه الآبار والمياه الجوفية والمركزية للمصانع والمزارع والمشاريع الكبرى داخل جمهورية مصر العربية بكفاءة تشغيلية مستدامة.</p>
-                </div>
-            </div>
+  <!-- Contact -->
+  <section class="section section-dark contact" id="contact">
+    <div class="container reveal">
+      <p class="eyebrow">تواصل معنا</p>
+      <h2>ابدأ مشروعك أو اطلب استشارة فنية</h2>
+      <p class="section-sub">فريق شركة إدريس جاهز للرد على استفساراتك وتحديد نظام المياه الأمثل لمنشأتك.</p>
+      <div class="contact-cards">
+        <a class="contact-card" href="https://wa.me/2010000434674" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span class="contact-label">الخط الساخن والدعم</span>
+          <span class="contact-name">م/ محمد</span>
+          <span class="contact-num" dir="ltr">01000434674</span>
+        </a>
+        <a class="contact-card" href="https://wa.me/201009656747" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span class="contact-label">المبيعات والاستشارات</span>
+          <span class="contact-name">م/ إسماعيل</span>
+          <span class="contact-num" dir="ltr">01009656747</span>
+        </a>
+      </div>
+      <p class="contact-site" dir="ltr">edreeswater.com</p>
+    </div>
+  </section>
+</main>
 
-            <div class="product-card">
-                <div class="image-wrapper">
-                    <div class="card-icon-badge"><i class="fa-solid fa-gears"></i></div>
-                    <img src="equipment.jpg" alt="تجهيزات وقطع غيار خطوط المياه">
-                </div>
-                <div class="card-body">
-                    <h3>التجهيزات والمستلزمات المائية</h3>
-                    <p>مجموعة واسعة من التجهيزات والمكونات الميكانيكية والذكية تشمل المضخات، العدادات ، وقطع الغيار المعتمدة لمحطات وفلاتر المياه.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+<footer>
+  <img src="Logo.png" alt="شعار شركة إدريس للتجهيزات المائية">
+  <p>© <span id="year">2026</span> شركة إدريس للتجهيزات المائية. جميع الحقوق محفوظة.</p>
+</footer>
 
-    <section class="features-section">
-        <div class="features-grid">
-            <div class="feature-box">
-                <div class="feature-icon"><i class="fa-solid fa-microchip"></i></div>
-                <h4>تكنولوجيا ذكية متطورة</h4>
-                <p>نعتمد على أحدث التقنيات الهندسية لضمان استدامة الأنظمة وتوفير استهلاك الطاقة والمياه.</p>
-            </div>
-            <div class="feature-box">
-                <div class="feature-icon"><i class="fa-solid fa-droplet"></i></div>
-                <h4>حلول مخصصة لمصر</h4>
-                <p>ندرس طبيعة المياه ونقدم أنظمة معالجة مصممة خصيصاً لتناسب الاحتياجات التشغيلية.</p>
-            </div>
-            <div class="feature-box">
-                <div class="feature-icon"><i class="fa-solid fa-user-gear"></i></div>
-                <h4>دعم هندسي متكامل</h4>
-                <p>فريق متخصص من المهندسين والفنيين جاهز للتصميم والتركيب والمتابعة الدورية بأعلى دقة.</p>
-            </div>
-        </div>
-    </section>
+<a class="float-whatsapp" href="https://wa.me/2010000434674" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب"><i class="fa-brands fa-whatsapp"></i></a>
 
-    <section class="cta-premium">
-        <h2>بدء مشروعك أو طلب استشارة فنية؟</h2>
-        <p>فريق خبراء شركة إدريس جاهز للرد الفوري على استفساراتكم لتحديد النظام المائي الأمثل لمنشأتك.</p>
-        
-        <div class="contact-buttons-container">
-            <a href="https://wa.me/2010000434674" class="action-btn" target="_blank">
-                <div class="btn-info">
-                    <i class="fa-brands fa-whatsapp main-icon"></i>
-                    <div>
-                        <span class="btn-label">الخط الساخن والدعم</span>
-                        <span class="phone-num">م/محمــد &nbsp;&nbsp; 01000434674</span>
-                    </div>
-                </div>
-                <i class="fa-solid fa-chevron-left arrow-icon"></i>
-            </a>
-
-            <a href="https://wa.me/201009656747" class="action-btn" target="_blank">
-                <div class="btn-info">
-                    <i class="fa-brands fa-whatsapp main-icon"></i>
-                    <div>
-                        <span class="btn-label">المبيعات والاستشارات</span>
-                        <span class="phone-num">م/اسمــاعيل &nbsp;&nbsp; 01009656747</span>
-                    </div>
-                </div>
-                <i class="fa-solid fa-chevron-left arrow-icon"></i>
-            </a>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 شركة إدريس للتجهيزات المائية. جميع الحقوق محفوظة.</p>
-    </footer>
-
-    <script src="script.js"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>
